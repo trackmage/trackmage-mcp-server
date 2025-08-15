@@ -1,4 +1,5 @@
 # TrackMage MCP Server - Shipment Tracking API & Logistics API Integration
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/trackmage/trackmage-mcp-server)](https://archestra.ai/mcp-catalog/trackmage__trackmage-mcp-server)
 
 A Model Context Protocol (MCP) server for shipment tracking api, package monitoring, and logistics management using the TrackMage API. Supports tracking across 1600+ carriers worldwide.
 
