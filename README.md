@@ -9,6 +9,10 @@ A Model Context Protocol (MCP) server for shipment tracking api, package monitor
 - **Tools**: Create shipments/orders, get shipment checkpoints, carrier detection
 - **Authentication**: OAuth with client credentials
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/trackmage-trackmage-mcp-server).
+
 ## ⚠️ Data Privacy Notice
 
 **Data sharing with your LLM provider**: This MCP server provides data to whichever LLM you're using (Claude, ChatGPT, etc.). While this is the expected behavior for MCP servers, please ensure you're comfortable sharing logistics data including tracking numbers, customer emails, addresses, and shipment details with your chosen LLM provider.
